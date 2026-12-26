@@ -116,5 +116,9 @@ Model gates run offline, for example `python pipeline/bpm.py --gate-b` or
 
 ## License
 
-Copyright © 2026 Brendan Waterval. All rights reserved. The code is public for reading and
-review. It is not licensed for reuse or redistribution without permission.
+The code is released under the [MIT License](LICENSE), Copyright © 2026
+Brendan Waterval.
+
+The license covers code only. Data keeps its own terms: the NBA.com stats data
+was obtained through a licensed API during a 2026 research window, and nothing
+under `data/` is licensed for reuse or redistribution.
